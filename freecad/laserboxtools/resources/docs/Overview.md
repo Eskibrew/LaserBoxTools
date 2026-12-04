@@ -78,7 +78,6 @@ LaserBoxTools/
 │   │   │   ├── __init__.py
 │   │   │   ├── add_slots_command.py
 │   │   │   ├── add_tabs_command.py
-│   │   │   ├── laser_box_tools_manipulator.py
 │   │   │   ├── living_hinge_command.py
 │   │   │   └── make_box_command.py
 │   │   ├── features
@@ -95,8 +94,11 @@ LaserBoxTools/
 │   │   │   ├── add_slots_task_panels.py
 │   │   │   ├── add_tabs_task_panels.py
 │   │   │   ├── living_hinge_task_panels.py
-│   │   │   ├── add_clots_task_panels.py
 │   │   │   └── make_box_task_panels.py
+│   │   ├── legacy
+│   │   │   ├── laserlivinghinge.py
+│   │   │   ├── laserslots.py
+│   │   │   └── lasertabs.py
 │   │   ├── resources
 │   │   │   ├── docs
 │   │   │   │   ├── Overview.md
@@ -109,15 +111,14 @@ LaserBoxTools/
 │   │   │   │   ├── slots.svg
 │   │   │   │   └── tabs.svg
 │   │   │   ├── translations
-│   │   │   │   ├── laserboxtools_es-ES.ts
 │   │   │   │   ├── README.md
 │   │   │   │   └── update_translation.py
-│   │   │   └── ui
-│   │   │       ├── hinge.ui
-│   │   │       ├── makebox.ui
-│   │   │       ├── slots.ui
-│   │   │       ├── tabs.ui
-│   │   │       └── __init__.py.py
+│   │   │   ├── ui
+│   │   │   │   ├── hinge.ui
+│   │   │   │   ├── makebox.ui
+│   │   │   │   ├── slots.ui
+│   │   │   │   └── tabs.ui
+│   │   │   └── __init__.py
 │   │   ├── src
 │   │   │   ├── create_slots.py
 │   │   │   ├── create_tabs.py
@@ -126,15 +127,11 @@ LaserBoxTools/
 │   │   ├── __init__.py
 │   │   ├── init_gui.py
 │   │   ├── laser_box_tools_workbench.py
+│   │   ├── migrate.py
 │   │   └── version.py
-│   ├── src
-│   │   ├── laserlivinghinge.py
-│   │   ├── laserslots.py
-│   │   └── lasertabs.py
 ├── LICENSE-Assets
 ├── LICENSE-Code
 ├── package.xml
-├── pixi.toml
 ├── pyproject.toml
 └── README.md
 ```

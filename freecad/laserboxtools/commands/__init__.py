@@ -1,4 +1,23 @@
 # SPDX-License-Identifier: LGPL-2.1-or-later
+# SPDX-FileCopyrightText: 2026 EskiBrew
+# SPDX-FileNotice: Part of the FreeCAD project.
+
+################################################################################
+#                                                                              #
+#   FreeCAD is free software: you can redistribute it and/or modify            #
+#   it under the terms of the GNU Lesser General Public License as             #
+#   published by the Free Software Foundation, either version 2.1              #
+#   of the License, or (at your option) any later version.                     #
+#                                                                              #
+#   FreeCAD is distributed in the hope that it will be useful,                 #
+#   but WITHOUT ANY WARRANTY; without even the implied warranty                #
+#   of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.                    #
+#   See the GNU Lesser General Public License for more details.                #
+#                                                                              #
+#   You should have received a copy of the GNU Lesser General Public           #
+#   License along with FreeCAD. If not, see https://www.gnu.org/licenses       #
+#                                                                              #
+################################################################################
 
 """
 laserboxtools Command Module
@@ -20,21 +39,6 @@ usually done in init_gui.py or the workbench's Initialize() method.
 Commands only work in GUI mode and are typically defined per workbench. For scriptable
 operations, consider providing a corresponding Python function alongside the command.
 
-Example:
-    class MyCommand:
-        def GetResources(self):
-            return {'Pixmap': 'MyCommand.svg',
-                    'MenuText': translate("laserboxtools", "My Command"),
-                    'ToolTip': translate("laserboxtools", "Description")}
-
-        def Activated(self):
-            print("Command activated")
-
-        def IsActive(self):
-            return True
-
-    FreeCADGui.addCommand("My_Command", MyCommand())
-
 Notice:
     Adding commands with FreeCADGui.addCommand(...) does not create Menus or Toolbar actions automatically.
     Once the command is added, it can be used via FreeCADGui.runCommand().
@@ -49,7 +53,6 @@ Good practices:
     - Export command classes here it to make it explicit public
 """
 
-from .laser_box_tools_manipulator import WorkbenchManipulator as WorkbenchManipulator
 from .make_box_command import LBMakeBoxCommand as LBMakeBoxCommand
 from .add_tabs_command import LBTabsCommand as LBTabsCommand
 from .add_slots_command import LBSlotsCommand as LBSlotsCommand
